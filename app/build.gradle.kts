@@ -55,4 +55,5 @@ dependencies {
     debugImplementation(libs.ui.tooling)
     debugImplementation(libs.ui.test.manifest)
     implementation("androidx.compose.material:material-icons-extended")
+    implementation("androidx.wear.compose:compose-navigation")
 }
