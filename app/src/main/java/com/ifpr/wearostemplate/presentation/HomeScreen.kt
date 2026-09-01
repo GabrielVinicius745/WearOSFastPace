@@ -30,7 +30,6 @@ fun HomeScreen(
 ) {
     val colorTopBg = Color(0xFF2C5234)
     val colorBottomBg = Color(0xFF5A9E74)
-    val colorPlayButton = Color(0xFF3B5E45)
     val colorTextFast = Color(0xFFA1A1BA)
     val colorTextPace = Color(0xFF86E041)
 
@@ -95,7 +94,7 @@ fun HomeScreen(
                     Button(
                         onClick = onStartClick,
                         colors = ButtonDefaults.buttonColors(
-                            backgroundColor = colorPlayButton,
+                            backgroundColor = Color.Black, //
                             contentColor = colorTextPace
                         ),
                         shape = CircleShape,

@@ -6,6 +6,7 @@ plugins {
 }
 
 android {
+
     namespace = "com.ifpr.wearostemplate"
     compileSdk = 36
 
@@ -67,10 +68,9 @@ dependencies {
     implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.database)
     implementation(libs.play.services.location)
+    implementation(libs.material.icons.extended)
     androidTestImplementation(platform(libs.compose.bom))
     androidTestImplementation(libs.ui.test.junit4)
     debugImplementation(libs.ui.tooling)
     debugImplementation(libs.ui.test.manifest)
-    implementation("androidx.compose.material:material-icons-extended")
-    implementation("androidx.wear.compose:compose-navigation")
 }

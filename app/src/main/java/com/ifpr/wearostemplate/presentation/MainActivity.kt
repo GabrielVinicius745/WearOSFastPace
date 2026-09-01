@@ -1,12 +1,14 @@
 package com.ifpr.wearostemplate.presentation
 
 import android.Manifest
+import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.location.Location
 import android.os.Bundle
 import android.os.SystemClock
 import android.widget.Button
+import android.widget.ImageButton
 import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.ComponentActivity
@@ -19,6 +21,7 @@ import com.google.android.gms.location.LocationRequest
 import com.google.android.gms.location.LocationResult
 import com.google.android.gms.location.LocationServices
 import com.google.android.gms.location.Priority
+import com.google.firebase.FirebaseApp
 import com.google.firebase.database.FirebaseDatabase
 import com.ifpr.wearostemplate.R
 import com.ifpr.wearostemplate.presentation.baseclasses.Corrida
@@ -51,9 +54,9 @@ class MainActivity : ComponentActivity() {
     private lateinit var txtDistancia: TextView
     private lateinit var txtRitmo: TextView
 
-    private lateinit var btnStart: Button
-    private lateinit var btnStop: Button
-    private lateinit var btnPerfil: Button
+    private lateinit var btnStart: ImageButton
+    private lateinit var btnStop: ImageButton
+    private lateinit var btnPerfil: ImageButton
 
     // =========================================================
     // DADOS DA CORRIDA
@@ -123,6 +126,8 @@ class MainActivity : ComponentActivity() {
         installSplashScreen()
 
         super.onCreate(savedInstanceState)
+
+        FirebaseApp.initializeApp(baseContext)
 
         setTheme(android.R.style.Theme_DeviceDefault)
 
